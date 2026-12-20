@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon World | A Magical Place</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">🎀 Cartoon World</a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="tagline">♡ A little world of happiness ♡</span>
+            <h1>Welcome to the <span>Cartoon World!</span></h1>
+            <p>
+                Relive your childhood with your favourite cartoon
+                characters. A magical place full of memories,
+                laughter and happiness!
+            </p>
+            <a href="#gallery" class="explore-btn">Explore Cartoons ♡</a>
+        </div>
+
+        <div class="floating-decor decor-one">⭐</div>
+        <div class="floating-decor decor-two">🎀</div>
+        <div class="floating-decor decor-three">🌸</div>
+        <div class="floating-decor decor-four">💗</div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-heading">
+            <span>♡ OUR LITTLE COLLECTION ♡</span>
+            <h2>Meet Your Favourite Cartoons</h2>
+            <p>Every character has a special place in our hearts!</p>
+        </div>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search your favourite cartoon..."
+            >
+            <span>🔍</span>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Classic">Classic</button>
+            <button class="filter-btn" data-category="Anime">Anime</button>
+            <button class="filter-btn" data-category="Funny">Funny</button>
+        </div>
+
+        <div class="cartoon-container" id="cartoonContainer"></div>
+
+        <p id="noResults" class="no-results" hidden>
+            Oops! No cartoons found. Try another name! 💗
+        </p>
+
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="about-card">
+            <div class="about-icon">🌷</div>
+            <h2>About Cartoon World</h2>
+
+            <p>
+                Cartoon World is a happy little corner for cartoon lovers.
+                Explore your favourite characters and bring back
+                beautiful childhood memories.
+            </p>
+
+            <p>
+                Growing up is compulsory, but growing out of cartoons
+                is definitely not!
+            </p>
+
+            <span>Made with Love ♡</span>
+        </div>
+    </section>
+
+    <div class="modal" id="cartoonModal">
+        <div class="modal-content">
+            <button class="close-btn" id="closeModal">×</button>
+            <img id="modalImage" src="" alt="Cartoon">
+            <h2 id="modalName"></h2>
+            <p id="modalShow"></p>
+            <p id="modalDescription"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>🌸 Cartoon World © 2026</p>
+        <p>Made with love for all cartoon lovers ♡</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
